@@ -1,20 +1,20 @@
 // app/page.tsx
-import RecipeCard from "./components/RecipeCard";
+import NavBar from "./components/NavBar";
+import RecipeGrid from "./components/RecipeGrid";
 import { recipes } from "./data/recipes";
 
 export default function Home() {
   return (
-    <main className="container">
-      <section className="hero">
-        <h1>Find your next bite.</h1>
-        <p>Simple, everyday recipes built for real kitchens.</p>
-      </section>
+    <>
+      <NavBar />
+      <main className="container">
+        <header className="hero">
+          <h1>Find your next bite.</h1>
+          <p>Browse quick, homemade recipes or search by dish and cuisine.</p>
+        </header>
 
-      <section className="grid" aria-label="Recipe list">
-        {recipes.map((recipe) => (
-          <RecipeCard key={recipe.id} recipe={recipe} />
-        ))}
-      </section>
-    </main>
+        <RecipeGrid recipes={recipes} />
+      </main>
+    </>
   );
 }
