@@ -1,3 +1,10 @@
+- Build and Deployment Evidence
+- Build command: npm run build
+- Deployment platform: GitHub Pages
+- GitHub Actions workflow: https://github.com/aasthabindra12/nextbites/actions
+- Live homepage: https://aasthabindra12.github.io/nextbites/
+- Live recipe detail page: https://aasthabindra12.github.io/nextbites/recipe/avocado-toast/
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
